@@ -76,4 +76,3 @@ npm run build
 ## 许可证与来源说明
 
 本项目采用 AGPL-3.0-or-later。项目中保留了适用的许可证和来源说明，详见 [NOTICE.md](NOTICE.md) 与 [LICENSE](LICENSE)。本项目是独立的离线扩展，与 Zotero、任何在线翻译服务或其他项目的维护者不存在隶属关系。
-

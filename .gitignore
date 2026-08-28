@@ -1,0 +1,13 @@
+build
+logs
+node_modules
+venv
+models
+offline-bridge/__pycache__
+pnpm-lock.yaml
+yarn.lock
+tsconfig.tsbuildinfo
+zotero-cmd.json
+.DS_Store
+.env
+.scaffold

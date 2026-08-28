@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "zotero-offline-translate@zotero.org": {
+      "updates": [
+        {
+          "version": "0.1.0",
+          "update_link": "https://github.com/Ultracold-molecule/zotero-offline-translate/releases/download/v0.1.0/zotero-offline-translate.xpi"
+        }
+      ]
+    }
+  }
+}
