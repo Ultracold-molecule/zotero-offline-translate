@@ -4,9 +4,10 @@
       "updates": [
         {
           "version": "0.1.0",
-          "update_link": "https://github.com/Ultracold-molecule/zotero-offline-translate/releases/download/v0.1.0/zotero-offline-translate.xpi"
+          "update_link": "https://raw.githubusercontent.com/Ultracold-molecule/zotero-offline-translate/main/dist/zotero-offline-translate-0.1.0.xpi"
         }
       ]
     }
   }
 }
+

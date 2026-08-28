@@ -15,7 +15,7 @@
 
 ### 1. 安装 Zotero 插件
 
-从 GitHub Releases 下载 `.xpi`，在 Zotero 中打开“工具 → 插件”，点击右上角齿轮，选择“从文件安装插件”。安装完成后按 Zotero 的提示重启。
+从仓库的 [dist/zotero-offline-translate-0.1.0.xpi](https://github.com/Ultracold-molecule/zotero-offline-translate/raw/refs/heads/main/dist/zotero-offline-translate-0.1.0.xpi) 下载 `.xpi`，在 Zotero 中打开“工具 → 插件”，点击右上角齿轮，选择“从文件安装插件”。安装完成后按 Zotero 的提示重启。
 
 ### 2. 安装本地运行时和模型
 
@@ -64,7 +64,7 @@ npm install
 npm run build
 ```
 
-构建生成的 `.xpi` 位于 `build` 目录。模型文件和运行时环境不应提交到 Git 仓库，发布时请通过 Release 说明提供运行时安装步骤。
+构建生成的 `.xpi` 位于 `build` 目录。发布时将构建产物放入 `dist`；模型文件和运行时环境不应提交到 Git 仓库。
 
 ## 限制与隐私
 
@@ -76,3 +76,4 @@ npm run build
 ## 许可证与来源说明
 
 本项目采用 AGPL-3.0-or-later。项目中保留了适用的许可证和来源说明，详见 [NOTICE.md](NOTICE.md) 与 [LICENSE](LICENSE)。本项目是独立的离线扩展，与 Zotero、任何在线翻译服务或其他项目的维护者不存在隶属关系。
+
